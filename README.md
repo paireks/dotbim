@@ -67,6 +67,7 @@ If you're a developer, check out this document: https://github.com/paireks/dotbi
 | dotbim-archicad | [Click](https://bimdots.com/product/dotbim-in-out/) | Bimdots |
 | dotbim-blender | [Click](https://github.com/paireks/dotbim-blender) | Nathan Hild |
 | DotBimConvert/RevitExporter | [Click](https://github.com/RyugaRyuzaki/DotBimConvert/tree/main/RevitExporter) | Ryuga Ryuzaki |
+| DotBimExport | [Click](https://github.com/dosymep/revit-dotbim) | Biseuv Olzhas |
 | dotbimGH | [Click](https://github.com/paireks/dotbimGH) | Wojciech Radaczyński |
 | dotbimRH | [Click](https://github.com/seghier/DotBimRHImportExport) | Seghier Mohamed Abdelaziz |
 | dotbim-Tekla | [Click](https://warehouse.tekla.com/#/catalog/details/a68b0576-e978-4cf8-b8bf-d196eb72a5f2) | Grzegorz Olszewski |
